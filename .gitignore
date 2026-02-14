@@ -1,0 +1,27 @@
+# Build
+build/bin
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Frontend
+node_modules
+frontend/dist
+
+# Wails
+frontend/wailsjs/go
+frontend/wailsjs/runtime
+
+# Environment
+.env
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
